@@ -1,0 +1,7 @@
+- [Home](https://github.com/ItsAmmarB/DiscordFramework/wiki/Home)
+- [Discord](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord)
+    - [Token](https://github.com/ItsAmmarB/DiscordFramework/wiki/Token)
+    - Functionalities
+    - Permissions
+    - Methods
+    - Exports
