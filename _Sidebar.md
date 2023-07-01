@@ -1,7 +1,17 @@
-- [Home](https://github.com/ItsAmmarB/DiscordFramework/wiki/Home)
-- [Discord](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord)
-    - [Token](https://github.com/ItsAmmarB/DiscordFramework/wiki/Token)
-    - Functionalities
-    - Permissions
-    - Methods
-    - Exports
+- [DiscordFramework](https://github.com/ItsAmmarB/DiscordFramework/wiki/Home)
+    - [Discord](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord)
+        - [Token](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord_Token)
+        - [Functions](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord_Functions)
+        - [Exports](https://github.com/ItsAmmarB/DiscordFramework/wiki/Discord_Exports)
+    - [MongoDB](https://github.com/ItsAmmarB/DiscordFramework/wiki/MongoDB)
+        - [Credentials](https://github.com/ItsAmmarB/DiscordFramework/wiki/MongoDB_Credentials)
+        - [Functions](https://github.com/ItsAmmarB/DiscordFramework/wiki/MongoDB_Functions)
+        - [Exports](https://github.com/ItsAmmarB/DiscordFramework/wiki/MongoDB_Exports)
+    - [Extensions](https://github.com/ItsAmmarB/DiscordFramework/wiki/Extensions)
+        - [Functions](https://github.com/ItsAmmarB/DiscordFramework/wiki/Extensions_Functions)
+        - [Exports](https://github.com/ItsAmmarB/DiscordFramework/wiki/Extensions_Exports)
+    - [Web Panel](https://github.com/ItsAmmarB/DiscordFramework/wiki/Web_Panel)
+        - [Functions](https://github.com/ItsAmmarB/DiscordFramework/wiki/Web_Panel_Functions)
+        - [Exports](https://github.com/ItsAmmarB/DiscordFramework/wiki/Web_Panel_Exports)
+
+:D
